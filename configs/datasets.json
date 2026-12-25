@@ -1,0 +1,29 @@
+{
+  "Kvasir-SEG": {
+    "images": "Kvasir-SEG/images",
+    "masks": "Kvasir-SEG/masks"
+  },
+  "CVC-ClinicDB": {
+    "images": "CVC-ClinicDB/PNG/Original",
+    "masks": "CVC-ClinicDB/PNG/Ground Truth",
+    "groups": {
+      "file": "CVC-ClinicDB/metadata.csv",
+      "image_column": "png_image_path",
+      "group_column": "sequence_id"
+    }
+  },
+  "CVC-ColonDB": {
+    "images": "CVC-ColonDB/images",
+    "masks": "CVC-ColonDB/masks"
+  },
+  "ETIS-LaribPolypDB": {
+    "images": "ETIS-LaribPolypDB/images",
+    "masks": "ETIS-LaribPolypDB/masks"
+  },
+  "PolypGen": {
+    "sequences": "PolypGen/positive_cropped",
+    "images": "images",
+    "masks": "masks",
+    "split": "external"
+  }
+}

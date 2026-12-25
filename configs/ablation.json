@@ -1,0 +1,6 @@
+{
+  "full": {"gate": true, "levelset": true, "feedback": true},
+  "no_gate": {"gate": false, "levelset": true, "feedback": true},
+  "no_levelset": {"gate": true, "levelset": false, "feedback": true},
+  "no_feedback": {"gate": true, "levelset": true, "feedback": false}
+}

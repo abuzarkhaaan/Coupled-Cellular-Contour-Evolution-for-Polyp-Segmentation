@@ -1,0 +1,11 @@
+{
+  "mode": "pooled",
+  "channels": 32,
+  "size": 128,
+  "batch_size": 4,
+  "lr": 0.0003,
+  "epochs": 6,
+  "schedule": "warmup",
+  "augment": false,
+  "native_resolution": true
+}

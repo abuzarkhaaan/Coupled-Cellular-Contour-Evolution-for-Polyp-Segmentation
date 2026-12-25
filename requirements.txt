@@ -1,0 +1,4 @@
+numpy
+Pillow
+scipy
+torch>=2.3.1

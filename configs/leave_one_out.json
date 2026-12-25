@@ -1,0 +1,7 @@
+{
+  "mode": "leave_one_out",
+  "lr": 0.0005,
+  "tv_weight": 0.2,
+  "epochs": 4,
+  "schedule": "step"
+}
